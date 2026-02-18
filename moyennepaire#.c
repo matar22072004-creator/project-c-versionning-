@@ -23,10 +23,12 @@ int main(){
         }
         moy= somme/cpt;
         printf("la moyenne est %d\n",moy);
+
         if(nb_pair!=0){
             float moy=(float)somme/nb_pair;
             printf("moyenne des nombres paires=%.2f\n",(float)moy);
         }
+
         if(nb_impairs != 0) {
             float moy= (float)somme / nb_impairs;
             printf("Moyenne des nombres impairs = %.2f\n", moy);
